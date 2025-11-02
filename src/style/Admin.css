@@ -1,0 +1,64 @@
+.admin-container {
+  text-align: center;
+  padding: 30px;
+  font-family: sans-serif;
+}
+
+.form-container {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.admin-products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.admin-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.admin-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.admin-card button {
+  background: #dc3545;
+  margin-top: 10px;
+}
+
+.admin-card button:hover {
+  background: #b02a37;
+}

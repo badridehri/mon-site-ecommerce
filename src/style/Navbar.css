@@ -1,0 +1,47 @@
+.Navbar {
+  text-align: center;
+  padding: 30px;
+  font-family: sans-serif;
+}
+
+.ProduitsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.ProduitCard {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.ProduitCard:hover {
+  transform: translateY(-5px);
+}
+
+.ProduitCard img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
